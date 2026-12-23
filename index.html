@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The red string</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#cfdbd2;--ink:#1d2f2c;--soft:#48605a;--string:#c4122f}
+*{box-sizing:border-box;margin:0}
+body{background:var(--wall);color:var(--ink);font:400 1.1875rem/1.55 "Zilla Slab",Rockwell,"Roboto Slab",Georgia,serif}
+main{position:relative;max-width:1080px;margin:0 auto;padding:clamp(3rem,9vw,7rem) clamp(1.25rem,5vw,4rem) 8rem}
+#thread{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#thread path{fill:none;stroke:var(--string);stroke-width:2.5;stroke-linecap:round}
+header{max-width:44rem;margin-bottom:clamp(4rem,10vw,7rem)}
+h1{font-size:clamp(2.6rem,8vw,5.25rem);line-height:.98;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+header p{margin-top:1.5rem;font-size:1.3rem;max-width:34rem}
+h2{position:relative;font-size:1.25rem;font-weight:500;color:var(--soft);text-align:right;margin:0 0 3rem}
+.pin{position:relative;margin-left:calc(var(--x)*1%);padding-left:2.75rem;max-width:36rem;margin-bottom:6.5rem}
+.head{position:absolute;left:0;top:.55rem;width:20px;height:20px;border-radius:50%;background:var(--string);box-shadow:inset -3px -3px 0 #8e0b20,3px 5px 0 #1d2f2c33}
+h3{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.1;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+.when{color:var(--soft);margin-top:.15rem}
+.pin p:not(.when){margin-top:.8rem}
+.pin h3,.pin p,h2,header{z-index:1}
+.pin h3,.pin p{position:relative}
+#marc2{margin-top:15rem;margin-bottom:15rem}
+@media(max-width:720px){.pin{margin-left:calc(var(--x)*.35%);padding-left:2.25rem;margin-bottom:4.5rem}#marc2{margin-top:9rem;margin-bottom:9rem}}
+</style>
+</head>
+<body>
+<main>
+<svg id="thread" aria-hidden="true"></svg>
+<header>
+<h1>How a kid from third grade got me to Austin</h1>
+<p>Every pin here is a person or a place that led to the next one. Take one out and I end up somewhere else.</p>
+</header>
+<h2>Tullahoma, Tennessee</h2>
+<section class="pin" id="marc1" style="--x:6"><i class="head" aria-hidden="true"></i><h3>Marc</h3><p class="when">Third grade</p><p>“Are you awkward? I’m awkward too. Let’s be friends.” That’s how it works when you’re eight. Marc became my best friend, even though he lived eight miles away, which in Tullahoma is a trek.</p></section>
+<section class="pin" style="--x:30"><i class="head" aria-hidden="true"></i><h3>Jeremy</h3><p class="when">Sixth grade</p><p>Before the first bell, everybody waited on the bleachers in the gym. One group was playing a card game, and it turned out to be Magic: The Gathering. That’s where I met Jeremy.</p><p>He lived two miles from me, close enough to bike. We’d never met because the road between our neighborhoods was the line that decided which elementary school you went to.</p></section>
+<section class="pin" style="--x:14"><i class="head" aria-hidden="true"></i><h3>Derek</h3><p class="when">Freshman year</p><p>About 1,200 kids went to my high school. The punks, ravers, juggalos and leftover nerds all shared one corner, and that’s where Marc and I ended up.</p><p>Derek was a senior. When you’re a freshman and your friend is a senior, you meet the people he met when he was a freshman, and it keeps going up from there.</p></section>
+<section class="pin" style="--x:38"><i class="head" aria-hidden="true"></i><h3>Bradford</h3><p class="when">October 22, 1999</p><p>Five of us drove to Huntsville, Alabama for a rave called Dreams, listening to ICP and drum and bass the whole way. I was 14.</p><p>Somebody introduced me to a guy in a silver reflective shirt, wide open, with glasses way too small for his head. He asked where I was from. I said Tullahoma. He said, “Shit, me too.”</p></section>
+<section class="pin" style="--x:20"><i class="head" aria-hidden="true"></i><h3>Abram</h3><p class="when">Bradford’s house</p><p>Bradford lived a quarter mile from Jeremy. So I’d play Magic at one end of the street, and at the other end, in a giant five-bedroom house, Abram was teaching me to DJ on Chemical Brothers and Crystal Method records.</p><p>At first I liked it because people like the DJ. Then I learned the math behind beatmatching, and that’s when my brain started itching.</p></section>
+<section class="pin" style="--x:4"><i class="head" aria-hidden="true"></i><h3>The video store</h3><p class="when">Saturday mornings</p><p>The Magic tournaments were at a little video store, two or three miles away and mostly downhill. After a late night at Bradford’s I’d grab my cards out of my backpack and coast there on my bike.</p><p>I never really won. My deck was built around Living Death: throw your own creatures in the graveyard, then swap the graveyard with everything in play. I still have a lot of those cards.</p></section>
+<section class="pin" style="--x:28"><i class="head" aria-hidden="true"></i><h3>Taylor</h3><p class="when">Sophomore year</p><p>His dad’s work brought the family to town, near the Air Force base. Black hair, black clothes, black JNCOs. I said, “What’s up, dude?” and we hung out at least four days a week.</p><p>We listened to ICP, installed Linux, and I burned my first CD at his house. After junior year, his dad’s job moved them to Cedar Park, Texas.</p></section>
+<section class="pin" style="--x:12"><i class="head" aria-hidden="true"></i><h3>Crystal</h3><p class="when">Walmart, electronics</p><p>In Tullahoma, going to Walmart was an activity. One day Jeremy told me a girl with pink hair had just started working in electronics, and that I should go say hi.</p><p>Some time later I was riding through the produce section in a shopping cart, with Bradford, when I remembered. I told him to go get the stuff without me.</p></section>
+<h2>Texas</h2>
+<section class="pin" style="--x:34"><i class="head" aria-hidden="true"></i><h3>A house</h3><p class="when">With Crystal</p><p>Crystal and I moved to Texas and bought a house. It ended, I sold the house, and I moved into Houston.</p></section>
+<section class="pin" style="--x:18"><i class="head" aria-hidden="true"></i><h3>Charmagne</h3><p class="when">Houston</p><p>Four years, and plenty of stories of her own.</p><p>Dominic belongs around here too. He’s a major pin, just not one that moves the string.</p></section>
+<section class="pin" style="--x:40"><i class="head" aria-hidden="true"></i><h3>Brian</h3><p class="when">Around 2008</p><p>I left a comment on an episode of a World of Warcraft podcast called Raid Warning. I have no idea what it said, but on the next episode Brian, one of the hosts, called me out.</p><p>We started emailing, then building WordPress sites together. He designed them and I coded them, for local businesses and then for WoW bloggers. We did that for six years without meeting in person.</p></section>
+<section class="pin" id="marc2" style="--x:6"><i class="head" aria-hidden="true"></i><h3>Marc</h3><p>We’d drifted apart in high school. He died when we were in our mid-twenties.</p><p>Taylor reached out. He didn’t even know I was in Texas.</p><p>So I came up to Austin.</p></section>
+<h2>Austin</h2>
+<section class="pin" style="--x:26"><i class="head" aria-hidden="true"></i><h3>Blackbaud</h3><p class="when">2012</p><p>My second job in Austin, looking after websites for nonprofits like the National Audubon Society. My boss would come by while I was playing World of Warcraft and ask if my clients were happy. “A plus, dude.” “All right, carry on.”</p><p>He also kept bees, and gave me 14 pounds of honey to make mead for my one-year anniversary. I got bored and left after seven months. The mead came out minty.</p></section>
+<section class="pin" style="--x:42"><i class="head" aria-hidden="true"></i><h3>Brian, in person</h3><p class="when">San Mateo</p><p>Right as I was leaving, Brian asked if I wanted a job. After six years, he picked me up at SFO. It was July, I’d come straight from Texas in gym shorts, and it was 60 degrees.</p><p>I was employee number 10 at a startup in a large closet. They flew me out one week a month and kept asking what it would take to get me to move. I stayed in Austin.</p></section>
+<section class="pin" style="--x:16"><i class="head" aria-hidden="true"></i><h3>Spredfast, Volusion, RealMassive, Keller Williams</h3><p class="when">Back in town</p><p>A buddy recruited me to Spredfast. The other three came after it, in that order.</p></section>
+<section class="pin" style="--x:32"><i class="head" aria-hidden="true"></i><h3>Dani</h3><p class="when">A sabbatical</p><p>After Keller Williams I took time off and went to Colombia, where I met Dani in person for the first time.</p></section>
+<section class="pin" style="--x:10"><i class="head" aria-hidden="true"></i><h3>FloSports</h3><p class="when">Now</p><p>I build the tool our customer service team uses all day. They all know my name.</p><p>That’s as far as the string goes so far.</p></section>
+</main>
+<script>
+// Draws the string from pin to pin, plus one straight line from the first Marc to the second.
+(function(){
+  var main=document.querySelector('main'),svg=document.getElementById('thread');
+  function at(el){var a=el.getBoundingClientRect(),b=main.getBoundingClientRect();return[a.left-b.left+a.width/2,a.top-b.top+a.height/2]}
+  function draw(){
+    var pts=[].map.call(document.querySelectorAll('.head'),at),d='M'+pts[0],top=main.getBoundingClientRect().top,
+        ends=[].map.call(document.querySelectorAll('.pin'),function(s){return s.getBoundingClientRect().bottom-top});
+    for(var i=1;i<pts.length;i++){
+      // hang straight down beside the text, then swing over to the next pin
+      var p=pts[i-1],q=pts[i],y=ends[i-1]+6,h=q[1]-y;
+      d+=' C'+(p[0]-7)+','+(p[1]+(y-p[1])*.4)+' '+p[0]+','+(y-(y-p[1])*.2)+' '+p[0]+','+y;
+      d+=' C'+p[0]+','+(y+h*.55)+' '+q[0]+','+(q[1]-h*.55)+' '+q;
+    }
+    var a=at(document.querySelector('#marc1 .head')),b=at(document.querySelector('#marc2 .head')),x=Math.max(6,a[0]-(innerWidth<=720?16:44));
+    var t='M'+a+' L'+x+','+(a[1]+60)+' L'+x+','+(b[1]-60)+' L'+b;
+    svg.innerHTML='<path d="'+d+'"/><path d="'+t+'" style="stroke-width:1.25"/>';
+  }
+  draw();addEventListener('resize',draw);addEventListener('load',draw);
+  if(document.fonts)document.fonts.ready.then(draw);
+})();
+</script>
+</body>
+</html>
